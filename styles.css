@@ -1,0 +1,163 @@
+/* Reset ligero */
+* { box-sizing: border-box; }
+
+/* Fondo general */
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(102,126,234,0.18), transparent 10%),
+              radial-gradient(900px 500px at 90% 90%, rgba(118,75,162,0.14), transparent 10%),
+              linear-gradient(180deg, #0f172a 0%, #071029 100%);
+  color: #ffffff; /* Texto por defecto en blanco */
+}
+
+/* Tarjeta glass */
+.glass-card {
+  border-radius: 14px;
+  overflow: hidden;
+  backdrop-filter: blur(8px) saturate(120%);
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Panel izquierdo */
+.left-panel {
+  background: linear-gradient(180deg, rgba(102,126,234,0.18), rgba(118,75,162,0.12));
+  min-height: 100%;
+  color: #ffffff;
+}
+
+/* Icono circular */
+.icon-circle {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.06);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 -6px 18px rgba(0,0,0,0.25);
+}
+
+/* Inputs y grupos */
+.input-group-text {
+  background: rgba(255,255,255,0.03);
+  border: none;
+  color: #ffffff;
+}
+
+.form-control {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #ffffff;
+  padding: 0.6rem 0.75rem;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  border-radius: 6px;
+}
+
+.form-control::placeholder { color: rgba(255,255,255,0.65); }
+
+.form-control:focus {
+  outline: none;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(102,126,234,0.12);
+  border-color: rgba(102,126,234,0.9);
+}
+
+/* Botón toggle de contraseña */
+.toggle-pass {
+  border: none;
+  background: rgba(255,255,255,0.03);
+  color: #ffffff;
+}
+
+/* Valid/Invalid */
+.form-control.is-valid { border-color: rgba(39,174,96,0.9); }
+.form-control.is-invalid { border-color: rgba(231,76,60,0.9); }
+
+/* Mensajes de feedback */
+.invalid-feedback {
+  display: block;
+  color: #ffd6d6;
+  margin-top: 0.35rem;
+  min-height: 1.1em;
+}
+
+/* Botón principal */
+.btn-primary {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border: none;
+  box-shadow: 0 8px 24px rgba(118,75,162,0.18);
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover { transform: translateY(-3px); }
+
+/* Texto pequeño */
+.form-text, .small { color: rgba(255,255,255,0.85); }
+
+/* Password display (asteriscos) */
+.password-display { color: rgba(255,255,255,0.9); }
+
+.form-title,
+.left-panel h2,
+.left-panel p,
+.left-panel .icon-circle i,
+.form-label,
+.input-group-text {
+  color: #ffffff !important;
+}
+
+
+.form-title {
+  color: #ffffff !important;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.55);
+}
+
+/* Responsive tweaks */
+@media (max-width: 991px) {
+  .left-panel { display: none !important; }
+  .glass-card { border-radius: 12px; }
+}
+
+/* Micro-animación para icono */
+.icon-circle i { transition: transform 0.25s ease; }
+.left-panel:hover .icon-circle i { transform: rotate(-8deg) scale(1.05); }
+
+
+.form-text,
+#err-email,            
+small.form-text {
+  color: #ffffff !important;
+  opacity: 0.95;
+}
+
+label[for="email"],
+#email + .invalid-feedback {
+  color: #ffffff !important;
+}
+
+
+.form-title,
+h1.h3.mb-3.text-center,
+section .form-title,
+section h1.h3.mb-3.text-center {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6) !important;
+  -webkit-text-stroke: 0.2px rgba(0,0,0,0.12) !important;
+  opacity: 1 !important;
+}
+
+
+.form-title.text-muted,
+h1.h3.mb-3.text-center.text-muted {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
